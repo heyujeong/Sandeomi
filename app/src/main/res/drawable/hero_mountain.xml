@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  홈 상단 산 그림. 같은 이름(hero_mountain)의 xml, png, webp로 교체할 수 있어요.
+  그림을 바꾸면 HeroSection.kt의 HeroConfig(비율, 등산로 좌표)도 함께 맞춰주세요.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="276dp"
+    android:height="170dp"
+    android:viewportWidth="276"
+    android:viewportHeight="170">
+    <!-- 하늘 -->
+    <path
+        android:fillColor="#87D3F8"
+        android:pathData="M0,0h276v170h-276z" />
+    <!-- 해 -->
+    <path
+        android:fillColor="#FFD93B"
+        android:pathData="M26,34a10,10 0 1,0 20,0a10,10 0 1,0 -20,0Z"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M36,18L36,13M52,34L57,35M20,34L15,33M47,25L51,21M25,25L21,21M47,43L51,47M25,43L21,47"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+    <!-- 구름 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M212,40C206,40 206,32 213,32C213,25 223,24 226,30C232,27 240,32 237,38C241,41 237,42 233,41Z"
+        android:strokeColor="#6BB6DB"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round" />
+    <!-- 뒤쪽 산 -->
+    <path
+        android:fillColor="#8DF0B5"
+        android:pathData="M176,172Q222,96 244,70Q262,118 290,172Z" />
+    <path
+        android:pathData="M174,175Q220,94 243,66Q264,118 292,175"
+        android:strokeColor="#1E8F4E"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 앞쪽 큰 산 -->
+    <path
+        android:fillColor="#37DE7A"
+        android:pathData="M4,172Q70,72 140,28Q205,82 274,172Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,28L128,46L134,43L140,50L146,43L153,48L157,44Z" />
+    <path
+        android:pathData="M2,175Q68,70 139,26Q206,80 276,175"
+        android:strokeColor="#1E8F4E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 정상 깃발 -->
+    <path
+        android:pathData="M140,28L140,10"
+        android:strokeColor="#7A4B2A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M140,10L156,16L140,22Z" />
+</vector>
