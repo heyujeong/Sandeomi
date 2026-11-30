@@ -6,12 +6,11 @@
 > "산더미처럼 쌓인 캡쳐" 라는 말에서 출발했습니다. 정리한 파일 수 / 전체 파일 수를 산을 오르는 진행도로 보여줍니다.
 
 <!--
-스크린샷을 추가하려면 docs/screenshots 폴더에 이미지를 넣고 아래 주석을 해제하세요.
+스크린샷을 추가하려면 docs/screenshots 폴더에 이미지를 넣고 아래 주석을 해제하세요.-->
 
 | 홈 | 정리하기 | 갤러리 | 카테고리 관리 |
 | --- | --- | --- | --- |
 | ![home](docs/screenshots/home.png) | ![sorting](docs/screenshots/sorting.png) | ![viewer](docs/screenshots/viewer.png) | ![manage](docs/screenshots/manage.png) |
--->
 
 ## 왜 만들었나
 
